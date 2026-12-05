@@ -28,9 +28,9 @@ The system calculates ticket fares, GST, and the total booking amount before dis
 ## Concepts Applied
 
 - Variables and Data Types
-- Conditional Statements (`if-else`)
+- Conditional Statements (if-else)
 - Switch Statements
-- Loops (`do-while`)
+- Loops (do-while)
 - String Handling and Validation
 - Arithmetic Operations
 - User Input using Scanner
