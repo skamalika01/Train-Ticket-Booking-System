@@ -51,13 +51,10 @@ The system calculates ticket fares, GST, and the total booking amount before dis
    java Train
    ```
 
-## Project Structure
+## Project Files
 
-```text
-Java-Train-Ticket-Booking-System/
-├── Train.java
-└── README.md
-```
+- `Train.java` – Main Java program containing the train ticket booking system.
+- `README.md` – Project documentation and instructions.
 
 ## Future Improvements
 
